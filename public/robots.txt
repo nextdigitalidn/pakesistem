@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /home
+Disallow: /subscription/
+Disallow: /business/register
+Disallow: /login
+Disallow: /password/
+
+Sitemap: https://pakesistem.com/sitemap.xml

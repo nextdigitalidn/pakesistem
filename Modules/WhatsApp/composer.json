@@ -1,0 +1,23 @@
+{
+    "name": "starset/whatsapp",
+    "description": "",
+    "authors": [
+        {
+            "name": "Starset",
+            "email": "developer@starset.id"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\WhatsApp\\": ""
+        }
+    }
+}

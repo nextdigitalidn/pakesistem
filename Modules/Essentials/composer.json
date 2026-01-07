@@ -1,0 +1,27 @@
+{
+    "name": "asoris/essentials",
+    "description": "",
+    "authors": [
+        {
+            "name": "Satrio Dwi Prabowo",
+            "email": "sdp@asoris.co.id"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Essentials\\Providers\\EssentialsServiceProvider"
+            ],
+            "aliases": {
+                
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Essentials\\": ""
+        }
+    },
+    "require": {
+    }
+}

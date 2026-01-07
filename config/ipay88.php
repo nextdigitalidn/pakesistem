@@ -1,0 +1,32 @@
+<?php
+
+return [
+    'merchant_code' => env('IPAY88_MERCHANT_CODE', 'ID01301'),
+    'merchant_key' => env('IPAY88_MERCHANT_KEY', '5TyLi22NRz'),
+    'sandbox' => env('IPAY88_SANDBOX', true),
+    'api_version' => env('IPAY88_API_VERSION', '2.0'),
+    'payment_url' => env('IPAY88_PAYMENT_URL', 'https://sandbox.ipay88.co.id/ePayment/WebService/PaymentAPI/Checkout'),
+    'currency' => env('IPAY88_CURRENCY', 'IDR'),
+    'language' => env('IPAY88_LANGUAGE', '2'),
+    'response_url' => env('IPAY88_RESPONSE_URL', ''),
+    'return_url' => env('IPAY88_RETURN_URL', ''),
+    'payment_methods' => [
+        '105' => 'Credit Card',
+        '120' => 'QRIS',
+        '119' => 'Mandiri VA',
+        '9' => 'Maybank VA',
+        '112' => 'Permata VA',
+        '118' => 'BRI VA',
+        '83' => 'BNI VA',
+        '140' => 'BCA VA',
+        '135' => 'CIMB VA',
+        '111' => 'Danamon VA',
+        '63' => 'OVO',
+        '77' => 'DANA',
+        '13' => 'LinkAja',
+        '133' => 'Shopeepay',
+        '55' => 'Kredivo',
+        '71' => 'Akulaku',
+        '70' => 'Indodana',
+    ],
+];

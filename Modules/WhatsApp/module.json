@@ -1,0 +1,11 @@
+{
+    "name": "WhatsApp",
+    "alias": "whatsapp",
+    "description": "Allow to connect whatsapp api from WaSender & WAMD",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\WhatsApp\\Providers\\WhatsAppServiceProvider"
+    ],
+    "files": []
+}
